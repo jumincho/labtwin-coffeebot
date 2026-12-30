@@ -1,0 +1,24 @@
+__pycache__/
+node_modules/
+.venv/
+.env
+/build/
+
+# Simulator assets, checkpoints and raw recordings stay out of the repository.
+*.pt
+*.npz
+*.usd
+*.usdc
+*.mp4
+!/methods/actors/*.npz
+!/docs/media/before-after.mp4
+
+# Files that archive/prototype/bootstrap.py and the prototype scripts write.
+coffee/
+!/archive/research/coffee/
+/archive/prototype/g1/Controls.usda
+/archive/prototype/g1/Wet.usda
+/archive/prototype/g1/*_frames/
+/archive/prototype/g1/*.json
+!/archive/prototype/g1/hand_policy.json
+!/archive/prototype/g1/risk.json
